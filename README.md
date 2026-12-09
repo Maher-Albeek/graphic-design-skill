@@ -34,10 +34,16 @@ graphic-design-skill/
 │   ├── arabic-typography.md     # non-overused Arabic fonts + RTL rules + numerals
 │   ├── formats.md               # exact px/mm sizes, bleed, logo & favicon specs
 │   └── composition.md           # scale contrast, asymmetry, colour, texture
+├── resources/
+│   ├── resources.json           # ← the resource index: fonts (name+weights+script),
+│   │                            #   palettes (hex per direction), formats, logo specs
+│   ├── resources-board.html     # the same as a visual board (generated from the JSON)
+│   └── resources-board.png      # rendered board — swatches + type specimens + logo sizing
 ├── scripts/
 │   ├── render.py                # HTML → PNG (--scale 2) or PDF (--size A4 --bleed 3)
 │   ├── slop_check.py            # lints HTML/CSS for the banned "AI look" patterns
-│   └── fetch_fonts.sh           # downloads fonts locally (@fontsource) for offline render
+│   ├── fetch_fonts.sh           # downloads fonts locally (@fontsource) for offline render
+│   └── build_resources_board.py # regenerates the resources board from resources.json
 ├── templates/base.html          # fixed-canvas, RTL-ready skeleton + grain overlay
 ├── fonts/                        # local woff2 + fonts.css (so renders are deterministic)
 └── examples/                     # 4 complete, rendered designs — each a different direction
@@ -103,13 +109,28 @@ Each uses a **different** art direction and passes `slop_check.py`.
 | 2 | **NOOR** — bilingual wedding flyer | Editorial magazine | A5 print PDF |
 | 3 | **MAIM** — logo + business card | Swiss × geometric Kufi | brand board + 85×55 card |
 | 4 | **PRESS PLAY** — event post (EN) | Risograph 2-colour | 1080×1350 |
+| 5 | **ليلة طرب** — music-night poster (AR) | 70s Levantine cinema | 1080×1350 |
 
 <p>
-<img src="examples/01-mylab-tiktok/mylab-tiktok.png" width="200">
-<img src="examples/02-wedding-flyer/noor-wedding-flyer.png" width="200">
-<img src="examples/03-maim-brand/maim-brand-board.png" width="200">
-<img src="examples/04-event-ig-post/pressplay-ig.png" width="200">
+<img src="examples/01-mylab-tiktok/mylab-tiktok.png" width="165">
+<img src="examples/02-wedding-flyer/noor-wedding-flyer.png" width="165">
+<img src="examples/03-maim-brand/maim-brand-board.png" width="165">
+<img src="examples/04-event-ig-post/pressplay-ig.png" width="165">
+<img src="examples/05-tarab-poster/tarab-poster.png" width="165">
 </p>
+
+---
+
+## The resource board
+
+One place for every font, palette and size the skill uses — `resources/resources.json`
+(machine-readable) and `resources/resources-board.png` (visual). It catalogs **29 local
+fonts** (name · script · available weights), the **13 art-direction palettes** (exact
+hex), all **formats** (screen px + print mm/bleed), and the **logo lockup & favicon
+specs**. Regenerate the board after editing the JSON with
+`python3 scripts/build_resources_board.py`.
+
+<img src="resources/resources-board.png" width="640">
 
 ---
 

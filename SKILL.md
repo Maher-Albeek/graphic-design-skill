@@ -50,6 +50,12 @@ minimal" — that is the AI default and it is banned as a reflex choice (minimal
 is fine only when it is a *considered* choice like Swiss or Japanese minimal,
 with real craft behind it).
 
+Each direction's exact palette (hex), type pairing and signature moves are in
+`references/directions.md`; the same palettes, the full font list with available
+weights, the formats and the logo specs are consolidated in `resources/resources.json`
+(and visually in `resources/resources-board.png`) — read those to pick concrete
+colors, fonts and sizes.
+
 Then state your choice in your reply, in one line:
 
 > *Direction: **Risograph / 2-color print** — the brief is a grassroots community
@@ -117,6 +123,8 @@ Only when it passes the linter **and** the critique is it done.
 | `references/arabic-typography.md` | Any Arabic or bilingual work. |
 | `references/formats.md` | Step 1/3 — exact canvas sizes & bleed. |
 | `references/composition.md` | Step 3 — layout, scale, color, texture. |
+| `resources/resources.json` | **The resource index** — every font (name + weights + script, extracted from `fonts/`), every palette's exact hex per direction, all formats, and the logo lockup/favicon specs, in one machine-readable file. Pull palettes, font names and logo sizes from here. |
+| `resources/resources-board.png` | The same, as a visual board (swatches + type specimens + logo sizing) to eyeball. Regenerate with `python3 scripts/build_resources_board.py`. |
 
 ## Tools
 | Script | Purpose |

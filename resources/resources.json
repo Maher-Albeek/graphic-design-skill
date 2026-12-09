@@ -1,0 +1,1130 @@
+{
+  "skill": "graphic-designer",
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "note": "Resource index for the graphic-designer skill: fonts (weights extracted from fonts/), colour palettes per art direction, formats, and logo specs. Font files are local woff2 under fonts/ (fonts.css).",
+  "fonts": {
+    "arabic": [
+      {
+        "name": "Alexandria",
+        "script": "both",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Clean geometric sans (AR+LAT)",
+        "directions": [
+          "Brutalist",
+          "Swiss"
+        ]
+      },
+      {
+        "name": "Amiri",
+        "script": "arabic",
+        "weights": [
+          400,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Classical Naskh — body, poetry, heritage",
+        "directions": [
+          "Editorial",
+          "Vintage label"
+        ]
+      },
+      {
+        "name": "Aref Ruqaa",
+        "script": "arabic",
+        "weights": [
+          400,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Elegant Ruqʿah/Naskh display",
+        "directions": [
+          "Editorial",
+          "Vintage label",
+          "Photo cinematic"
+        ]
+      },
+      {
+        "name": "Blaka",
+        "script": "arabic",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Bold display (outline variants)",
+        "directions": [
+          "Acid",
+          "Zine"
+        ]
+      },
+      {
+        "name": "El Messiri",
+        "script": "arabic",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Modern with calligraphic flavor",
+        "directions": [
+          "Photo cinematic",
+          "Risograph"
+        ]
+      },
+      {
+        "name": "IBM Plex Sans Arabic",
+        "script": "both",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Corporate-humanist precise (AR+LAT)",
+        "directions": [
+          "Swiss",
+          "Editorial"
+        ]
+      },
+      {
+        "name": "Jomhuria",
+        "script": "arabic",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Very heavy poster display",
+        "directions": [
+          "70s cinema"
+        ]
+      },
+      {
+        "name": "Katibeh",
+        "script": "arabic",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Thin elegant display",
+        "directions": [
+          "70s cinema"
+        ]
+      },
+      {
+        "name": "Kufam",
+        "script": "arabic",
+        "weights": [
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Geometric Kufi with warmth",
+        "directions": [
+          "Kufi modernism"
+        ]
+      },
+      {
+        "name": "Lalezar",
+        "script": "arabic",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Friendly bold display",
+        "directions": [
+          "Zine",
+          "Memphis",
+          "Acid"
+        ]
+      },
+      {
+        "name": "Lemonada",
+        "script": "arabic",
+        "weights": [
+          300,
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Rounded, soft, friendly",
+        "directions": [
+          "Memphis"
+        ]
+      },
+      {
+        "name": "Marhey",
+        "script": "arabic",
+        "weights": [
+          300,
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Playful, friendly",
+        "directions": [
+          "Risograph",
+          "Memphis"
+        ]
+      },
+      {
+        "name": "Noto Kufi Arabic",
+        "script": "arabic",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Neutral Kufi, many weights, bold display",
+        "directions": [
+          "Brutalist",
+          "Kufi modernism"
+        ]
+      },
+      {
+        "name": "Rakkas",
+        "script": "arabic",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Tall dramatic display",
+        "directions": [
+          "70s cinema"
+        ]
+      },
+      {
+        "name": "Readex Pro",
+        "script": "both",
+        "weights": [
+          200,
+          300,
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Humanist low-contrast sans (AR+LAT)",
+        "directions": [
+          "Swiss",
+          "Japanese minimal"
+        ]
+      },
+      {
+        "name": "Reem Kufi",
+        "script": "arabic",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "arabic",
+          "latin"
+        ],
+        "use": "Geometric modern Kufi — brand, logos, headings",
+        "directions": [
+          "Kufi modernism",
+          "Bauhaus",
+          "Swiss"
+        ]
+      }
+    ],
+    "latin": [
+      {
+        "name": "Archivo",
+        "script": "latin",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Neutral grotesque, headlines",
+        "directions": [
+          "Swiss",
+          "Bauhaus",
+          "Vintage label",
+          "Memphis"
+        ]
+      },
+      {
+        "name": "Bricolage Grotesque",
+        "script": "latin",
+        "weights": [
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Characterful display grotesque",
+        "directions": [
+          "Risograph",
+          "Memphis"
+        ]
+      },
+      {
+        "name": "DM Serif Display",
+        "script": "latin",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "High-contrast display serif",
+        "directions": [
+          "Editorial"
+        ]
+      },
+      {
+        "name": "Fraunces",
+        "script": "latin",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Display serif (high opsz), elegance",
+        "directions": [
+          "Editorial",
+          "Risograph",
+          "70s cinema",
+          "Vintage label"
+        ]
+      },
+      {
+        "name": "Instrument Serif",
+        "script": "latin",
+        "weights": [
+          400
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Dramatic light display serif",
+        "directions": [
+          "Editorial",
+          "Photo cinematic"
+        ]
+      },
+      {
+        "name": "Libre Franklin",
+        "script": "latin",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Clean text / UI sans",
+        "directions": [
+          "Swiss",
+          "Photo cinematic",
+          "Japanese minimal"
+        ]
+      },
+      {
+        "name": "Newsreader",
+        "script": "latin",
+        "weights": [
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Editorial reading serif",
+        "directions": [
+          "Editorial"
+        ]
+      },
+      {
+        "name": "Public Sans",
+        "script": "latin",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Neutral government-grade sans",
+        "directions": [
+          "Swiss"
+        ]
+      },
+      {
+        "name": "Space Grotesk",
+        "script": "latin",
+        "weights": [
+          300,
+          400,
+          500,
+          600,
+          700
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Workmark / UI grotesque",
+        "directions": [
+          "Swiss",
+          "Kufi modernism",
+          "Brutalist"
+        ]
+      },
+      {
+        "name": "Space Mono",
+        "script": "latin",
+        "weights": [
+          400,
+          700
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Mono labels, captions, code",
+        "directions": [
+          "Swiss",
+          "Brutalist",
+          "Zine",
+          "Acid"
+        ]
+      },
+      {
+        "name": "Spectral",
+        "script": "latin",
+        "weights": [
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Refined text serif",
+        "directions": [
+          "Editorial"
+        ]
+      },
+      {
+        "name": "Syne",
+        "script": "latin",
+        "weights": [
+          400,
+          500,
+          600,
+          700,
+          800
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Quirky display sans",
+        "directions": [
+          "Bauhaus",
+          "Acid"
+        ]
+      },
+      {
+        "name": "Unbounded",
+        "script": "latin",
+        "weights": [
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "subsets_local": [
+          "latin"
+        ],
+        "use": "Extreme display sans",
+        "directions": [
+          "Brutalist",
+          "Acid"
+        ]
+      }
+    ]
+  },
+  "palettes": [
+    {
+      "direction": "Swiss International",
+      "colors": [
+        [
+          "Paper",
+          "#F4F1EA"
+        ],
+        [
+          "White",
+          "#FFFFFF"
+        ],
+        [
+          "Ink",
+          "#111111"
+        ],
+        [
+          "Signal red",
+          "#E3140A"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Archivo",
+          "Libre Franklin",
+          "Space Grotesk"
+        ],
+        "arabic": [
+          "IBM Plex Sans Arabic",
+          "Readex Pro"
+        ]
+      }
+    },
+    {
+      "direction": "Brutalist",
+      "colors": [
+        [
+          "White",
+          "#FFFFFF"
+        ],
+        [
+          "Black",
+          "#000000"
+        ],
+        [
+          "Shout orange",
+          "#FF4D00"
+        ],
+        [
+          "Electric blue",
+          "#2B00FF"
+        ],
+        [
+          "Acid",
+          "#C6FF00"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Archivo",
+          "Space Mono",
+          "Unbounded"
+        ],
+        "arabic": [
+          "Alexandria",
+          "Noto Kufi Arabic"
+        ]
+      }
+    },
+    {
+      "direction": "Risograph 2-colour",
+      "colors": [
+        [
+          "Fluoro pink",
+          "#FF48B0"
+        ],
+        [
+          "Riso blue",
+          "#0078BF"
+        ],
+        [
+          "Riso yellow",
+          "#FFD800"
+        ],
+        [
+          "Black",
+          "#111111"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Bricolage Grotesque",
+          "Fraunces"
+        ],
+        "arabic": [
+          "Marhey",
+          "El Messiri"
+        ]
+      }
+    },
+    {
+      "direction": "Bauhaus",
+      "colors": [
+        [
+          "Red",
+          "#E53922"
+        ],
+        [
+          "Blue",
+          "#2456A6"
+        ],
+        [
+          "Yellow",
+          "#F2C14E"
+        ],
+        [
+          "Black",
+          "#111111"
+        ],
+        [
+          "Paper",
+          "#F4F1EA"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Archivo",
+          "Syne"
+        ],
+        "arabic": [
+          "Reem Kufi"
+        ]
+      }
+    },
+    {
+      "direction": "Editorial magazine",
+      "colors": [
+        [
+          "Off-white",
+          "#F6F2EC"
+        ],
+        [
+          "Ink",
+          "#1A1A1A"
+        ],
+        [
+          "Oxblood",
+          "#9B2D1F"
+        ],
+        [
+          "Forest",
+          "#1E3A2F"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Fraunces",
+          "Instrument Serif",
+          "Newsreader",
+          "Spectral"
+        ],
+        "arabic": [
+          "Aref Ruqaa",
+          "Amiri"
+        ]
+      }
+    },
+    {
+      "direction": "70s Levantine cinema",
+      "colors": [
+        [
+          "Mustard",
+          "#E6A817"
+        ],
+        [
+          "Brick",
+          "#C23B22"
+        ],
+        [
+          "Teal",
+          "#1F6E6A"
+        ],
+        [
+          "Cream",
+          "#F2E8CF"
+        ],
+        [
+          "Warm black",
+          "#231A12"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Fraunces"
+        ],
+        "arabic": [
+          "Rakkas",
+          "Jomhuria",
+          "Katibeh",
+          "Amiri"
+        ]
+      }
+    },
+    {
+      "direction": "Arabic Kufi modernism",
+      "colors": [
+        [
+          "Ink",
+          "#141210"
+        ],
+        [
+          "Paper",
+          "#ECE7DC"
+        ],
+        [
+          "Brass",
+          "#B38A3F"
+        ],
+        [
+          "Deep green",
+          "#0E3B2E"
+        ],
+        [
+          "Deep red",
+          "#6E1423"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Space Grotesk"
+        ],
+        "arabic": [
+          "Reem Kufi",
+          "Kufam",
+          "Noto Kufi Arabic"
+        ]
+      }
+    },
+    {
+      "direction": "Zine / collage",
+      "colors": [
+        [
+          "Black",
+          "#111111"
+        ],
+        [
+          "Photocopy grey",
+          "#8A8A8A"
+        ],
+        [
+          "Highlighter yellow",
+          "#F7F733"
+        ],
+        [
+          "Hot pink",
+          "#FF2E63"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Space Mono",
+          "Archivo"
+        ],
+        "arabic": [
+          "Lalezar",
+          "Blaka"
+        ]
+      }
+    },
+    {
+      "direction": "Photo-led cinematic",
+      "colors": [
+        [
+          "Near-black",
+          "#141414"
+        ],
+        [
+          "White",
+          "#FFFFFF"
+        ],
+        [
+          "Graded accent",
+          "#C8803A"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Instrument Serif",
+          "Fraunces",
+          "Libre Franklin"
+        ],
+        "arabic": [
+          "El Messiri",
+          "Aref Ruqaa"
+        ]
+      }
+    },
+    {
+      "direction": "Japanese minimal",
+      "colors": [
+        [
+          "Paper",
+          "#FBFAF7"
+        ],
+        [
+          "Sumi ink",
+          "#1B1B1B"
+        ],
+        [
+          "Vermilion",
+          "#9C3B2E"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Libre Franklin"
+        ],
+        "arabic": [
+          "Readex Pro"
+        ]
+      }
+    },
+    {
+      "direction": "Acid / experimental",
+      "colors": [
+        [
+          "Chrome",
+          "#C9CDD2"
+        ],
+        [
+          "Acid green",
+          "#B6FF00"
+        ],
+        [
+          "Magenta",
+          "#FF00A8"
+        ],
+        [
+          "Black",
+          "#0A0A0A"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Unbounded",
+          "Syne",
+          "Space Mono"
+        ],
+        "arabic": [
+          "Blaka",
+          "Lalezar"
+        ]
+      }
+    },
+    {
+      "direction": "Memphis / postmodern",
+      "colors": [
+        [
+          "Mint",
+          "#4ECDC4"
+        ],
+        [
+          "Coral",
+          "#FF6B6B"
+        ],
+        [
+          "Yellow",
+          "#FFE66D"
+        ],
+        [
+          "Lilac",
+          "#B388EB"
+        ],
+        [
+          "Black",
+          "#111111"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Bricolage Grotesque",
+          "Archivo"
+        ],
+        "arabic": [
+          "Marhey",
+          "Lalezar",
+          "Lemonada"
+        ]
+      }
+    },
+    {
+      "direction": "Vintage packaging / label",
+      "colors": [
+        [
+          "Kraft",
+          "#C8A96A"
+        ],
+        [
+          "Cream",
+          "#EFE6D2"
+        ],
+        [
+          "Bottle green",
+          "#2C4A3B"
+        ],
+        [
+          "Oxblood",
+          "#6E2A2A"
+        ],
+        [
+          "Ink",
+          "#1E1A14"
+        ]
+      ],
+      "type": {
+        "latin": [
+          "Archivo",
+          "Fraunces"
+        ],
+        "arabic": [
+          "Amiri",
+          "Aref Ruqaa"
+        ]
+      }
+    }
+  ],
+  "formats": {
+    "screen_px": [
+      [
+        "Instagram post (portrait)",
+        "1080x1350",
+        "4:5"
+      ],
+      [
+        "Instagram square",
+        "1080x1080",
+        "1:1"
+      ],
+      [
+        "Story / TikTok / Reels",
+        "1080x1920",
+        "9:16"
+      ],
+      [
+        "YouTube thumbnail",
+        "1280x720",
+        "16:9"
+      ],
+      [
+        "Facebook / LinkedIn link",
+        "1200x630",
+        "1.91:1"
+      ],
+      [
+        "X / Twitter image",
+        "1600x900",
+        "16:9"
+      ],
+      [
+        "Pinterest pin",
+        "1000x1500",
+        "2:3"
+      ]
+    ],
+    "print_mm_trim_bleed3": [
+      [
+        "A3 poster",
+        "297x420",
+        "303x426"
+      ],
+      [
+        "A4 flyer/poster",
+        "210x297",
+        "216x303"
+      ],
+      [
+        "A5 flyer",
+        "148x210",
+        "154x216"
+      ],
+      [
+        "A6 postcard",
+        "105x148",
+        "111x154"
+      ],
+      [
+        "DL flyer",
+        "99x210",
+        "105x216"
+      ],
+      [
+        "Business card (intl)",
+        "85x55",
+        "91x61"
+      ],
+      [
+        "Business card (US)",
+        "89x51",
+        "95x57"
+      ]
+    ],
+    "safe_zone_vertical_video_px": {
+      "top": 220,
+      "bottom": 320,
+      "right": 120
+    },
+    "print_rules": {
+      "bleed_mm": 3,
+      "safe_margin_from_trim_mm": 5,
+      "dpi": 300
+    }
+  },
+  "logo_specs": {
+    "lockups": [
+      {
+        "name": "Square / avatar",
+        "size_px": "1000x1000",
+        "use": "avatars, app icon, stamp"
+      },
+      {
+        "name": "Horizontal",
+        "size_px": "1600x500",
+        "use": "headers, letterhead, email"
+      },
+      {
+        "name": "Stacked",
+        "note": "mark above wordmark",
+        "use": "narrow spaces"
+      }
+    ],
+    "monochrome": "One ink on paper, and reversed (paper on ink) — must survive with no colour.",
+    "clear_space": "min padding around mark = height of the mark's main letter",
+    "favicon_tests_px": [
+      32,
+      16
+    ],
+    "favicon_rule": "If the mark dies at 16px, simplify it.",
+    "business_card": {
+      "trim_mm": "85x55",
+      "bleed_mm": 3,
+      "min_text_from_trim_mm": 5,
+      "min_body_pt": 7
+    }
+  },
+  "textures": [
+    "film grain (SVG feTurbulence)",
+    "halftone dots",
+    "paper noise",
+    "riso overprint / misregistration (mix-blend-mode:multiply)"
+  ],
+  "license": "Fonts via @fontsource (SIL Open Font License)."
+}
