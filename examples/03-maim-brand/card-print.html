@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!--
+  MAIM business card — PRINT-READY front. Trim 85x55mm, 3mm bleed -> 91x61mm.
+    python3 scripts/render.py card-print.html maim-card-front.pdf --size 85x55 --bleed 3
+  Dark front: monogram + MAIM / ميم. Keep text >=5mm inside the trim.
+-->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MAIM — business card (print)</title>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  @page{size:91mm 61mm;margin:0;}
+  html,body{background:#2b2b2b;}
+  :root{--paper:#ECE7DC;--ink:#15130D;--amber:#C06A1F;}
+  .canvas{position:relative;width:91mm;height:61mm;overflow:hidden;background:var(--ink);
+    color:var(--paper);font-family:"Space Grotesk",sans-serif;
+    --m-bg:var(--paper);--m-fg:var(--ink);--m-ap:var(--amber);--m-ap2:var(--ink);}
+  /* trim guide is conceptual: 3mm bleed, content inset 8mm from paper edge */
+  .mark{position:absolute;top:8mm;left:8mm;width:17mm;height:17mm;}
+  .wm{position:absolute;right:8mm;bottom:7.5mm;text-align:right;}
+  .wm .en{font-weight:700;font-size:26pt;letter-spacing:.02em;line-height:.9;}
+  .wm .ar{font-family:"Reem Kufi";font-weight:700;font-size:17pt;direction:rtl;
+    color:var(--amber);margin-top:3px;}
+  .tag{position:absolute;left:8mm;bottom:8mm;font-family:"Space Mono",monospace;
+    font-size:8pt;letter-spacing:.24em;text-transform:uppercase;color:#b9b2a3;}
+  .mrk-bg{fill:var(--m-bg);}.mrk-fg{fill:var(--m-fg);}.mrk-ap{fill:var(--m-ap);}.mrk-ap2{fill:var(--m-ap2);}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <svg class="mark" viewBox="0 0 200 200" aria-hidden="true">
+      <rect class="mrk-bg" x="0" y="0" width="200" height="200"/>
+      <path class="mrk-fg" d="M34 160 V46 H70 L100 104 L130 46 H166 V160 H136 V96 L112 150 H88 L64 96 V160 Z"/>
+      <circle class="mrk-ap" cx="100" cy="78" r="15"/>
+      <circle class="mrk-ap2" cx="100" cy="78" r="6"/>
+    </svg>
+    <div class="tag">Photography · IT</div>
+    <div class="wm"><div class="en">MAIM</div><div class="ar">ميم</div></div>
+  </div>
+</body>
+</html>

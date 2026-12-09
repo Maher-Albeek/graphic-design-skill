@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!--
+  Example 1 — MyLab, Arabic TikTok / Reels cover. 1080x1920 (9:16).
+  Direction: BRUTALIST / NEO-BRUTALIST — a tech-experiments channel wants to read
+  bold, raw and confident, not corporate-navy. Stark ink on paper + one acid
+  signal color, hard borders, mono labels, hard offset shadow, type that overflows.
+  Arabic hero in Noto Kufi Arabic (heavy); Latin mono labels in Space Mono.
+  Title sits inside the vertical-video safe band (top ~220 / bottom ~320).
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>MyLab — TikTok cover</title>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#2b2b2b;}
+  .canvas{
+    position:relative;width:1080px;height:1920px;overflow:hidden;
+    background:#F3F0E7;color:#0E0E0E;
+    font-family:"Space Mono",monospace;
+  }
+  /* acid signal color used as flat blocks, never a gradient */
+  :root{--acid:#C9FF2E;--ink:#0E0E0E;--paper:#F3F0E7;--blue:#2130FF;}
+
+  /* hard grid rules */
+  .rule{position:absolute;left:0;right:0;height:5px;background:var(--ink);}
+
+  /* top meta bar — monospace, inside the top safe inset */
+  .meta{position:absolute;top:150px;left:64px;right:64px;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:26px;font-weight:700;text-transform:uppercase;
+    border-block:5px solid var(--ink);padding:18px 4px;}
+  .meta .lt{direction:ltr;letter-spacing:.08em;}
+  .meta .tag{font-family:"Noto Kufi Arabic";font-weight:700;letter-spacing:normal;
+    font-size:24px;text-transform:none;}
+
+  /* hero block */
+  .hero{position:absolute;top:360px;left:64px;right:64px;}
+  .kicker{font-family:"Noto Kufi Arabic";font-weight:500;font-size:34px;
+    color:#0E0E0E;margin-bottom:26px;line-height:1.5;}
+  .kicker b{background:var(--blue);color:#fff;padding:2px 14px 6px;font-weight:700;}
+
+  .word{font-family:"Noto Kufi Arabic";font-weight:900;line-height:.92;
+    font-size:340px;letter-spacing:normal;display:block;}
+  .w1{color:var(--ink);}
+  /* second word knocked out of a solid acid block with a hard offset shadow */
+  .w2wrap{display:inline-block;background:var(--acid);
+    box-shadow:16px 16px 0 var(--ink);margin-top:14px;padding:0 28px 26px;}
+  .w2{color:var(--ink);font-size:340px;}
+
+  /* latin lockup — letter-spacing is fine here (LTR only) */
+  .latin{direction:ltr;font-family:"Space Grotesk",sans-serif;font-weight:700;
+    font-size:92px;letter-spacing:.14em;margin-top:40px;text-transform:uppercase;}
+  .latin small{font-weight:500;letter-spacing:.3em;font-size:30px;
+    display:block;margin-top:14px;color:#3a3a3a;}
+
+  /* tagline chips */
+  .chips{position:absolute;left:64px;right:64px;top:1340px;
+    display:flex;gap:16px;flex-wrap:wrap;direction:rtl;}
+  .chip{font-family:"Noto Kufi Arabic";font-weight:700;font-size:34px;
+    border:5px solid var(--ink);padding:10px 26px 16px;background:var(--paper);}
+  .chip.fill{background:var(--ink);color:var(--paper);}
+
+  /* bottom handle bar — inside the bottom safe inset */
+  .foot{position:absolute;left:0;right:0;bottom:360px;height:118px;
+    background:var(--ink);color:var(--paper);display:flex;align-items:center;
+    justify-content:space-between;padding:0 64px;}
+  .foot .h{direction:ltr;font-family:"Space Mono",monospace;font-weight:700;
+    font-size:46px;letter-spacing:.04em;}
+  .foot .fw{font-family:"Noto Kufi Arabic";font-weight:700;font-size:40px;
+    display:flex;align-items:center;gap:18px;}
+  .foot .fw .m{color:var(--acid);font-family:"Space Mono";}
+
+  /* big index numeral bleeding off the edge, brutalist overflow */
+  .idx{position:absolute;left:-30px;top:600px;font-family:"Space Grotesk";
+    font-weight:700;font-size:300px;color:transparent;-webkit-text-stroke:4px #0E0E0E;
+    direction:ltr;opacity:.14;}
+
+  .grain::after{content:"";position:absolute;inset:0;pointer-events:none;
+    opacity:.08;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    background-size:140px 140px;}
+</style>
+</head>
+<body>
+  <div class="canvas grain">
+    <div class="idx">07</div>
+
+    <div class="meta">
+      <span class="lt">// MyLab</span>
+      <span class="tag">تقنية • برمجة • تجارب</span>
+    </div>
+
+    <div class="hero">
+      <div class="kicker">مختبر يفكّك <b>التقنية</b> ويعيد تركيبها أمامك</div>
+      <span class="word w1">ماي</span>
+      <span class="w2wrap"><span class="word w2">لاب</span></span>
+      <div class="latin">MyLab<small>BUILD · BREAK · LEARN</small></div>
+    </div>
+
+    <div class="chips">
+      <span class="chip fill">ذكاء اصطناعي</span>
+      <span class="chip">إلكترونيات</span>
+      <span class="chip">أكواد</span>
+    </div>
+
+    <div class="foot">
+      <span class="fw"><span class="m">@</span>تابعنا كل أسبوع</span>
+      <span class="h">@mylab</span>
+    </div>
+  </div>
+</body>
+</html>

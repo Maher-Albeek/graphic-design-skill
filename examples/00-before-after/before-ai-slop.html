@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+  "BEFORE" — the generic AI look, on purpose, for the README before/after.
+  This is what the skill exists to AVOID: purple->blue gradient, Inter, gradient
+  text, glassmorphism card, soft shadows, 16px rounded everything, centered &
+  symmetric, emoji as icons, a pill gradient button, sparkles.
+  It intentionally FAILS scripts/slop_check.py.
+-->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Event post — generic AI look (before)</title>
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#2b2b2b;}
+  .canvas{position:relative;width:1080px;height:1350px;overflow:hidden;
+    font-family:Inter,system-ui,sans-serif;color:#fff;text-align:center;
+    background:linear-gradient(135deg,#6a11cb 0%,#2575fc 100%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:80px;}
+  .blob{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.55;}
+  .b1{background:#a855f7;top:-120px;left:-120px;}
+  .b2{background:#22d3ee;bottom:-140px;right:-120px;}
+  .tag{position:relative;font-size:24px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;}
+  .title{position:relative;font-size:150px;font-weight:800;line-height:1;letter-spacing:-.02em;
+    background:linear-gradient(90deg,#ffffff,#c4b5fd,#67e8f9);-webkit-background-clip:text;
+    background-clip:text;-webkit-text-fill-color:transparent;}
+  .sub{position:relative;font-size:34px;font-weight:400;opacity:.92;max-width:720px;}
+  .card{position:relative;background:rgba(255,255,255,.12);backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:40px 54px;
+    box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;gap:40px;}
+  .card .i{font-size:22px;}.card .i span{display:block;font-size:30px;font-weight:700;margin-top:6px;}
+  .btn{position:relative;border-radius:999px;padding:22px 56px;font-size:28px;font-weight:700;
+    background:linear-gradient(90deg,#8b5cf6,#3b82f6);box-shadow:0 14px 34px rgba(59,130,246,.5);
+    border-radius:999px;}
+  .spark{position:absolute;font-size:50px;}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <span class="spark" style="top:120px;right:160px;">✨</span>
+    <span class="spark" style="bottom:200px;left:120px;">🎉</span>
+    <div class="tag">🎧 Listening Party</div>
+    <div class="title">Press Play</div>
+    <div class="sub">🚀 A late-night session of records, risograph &amp; print. Join us ✨</div>
+    <div class="card">
+      <div class="i">📅 When<span>Sat 14 Feb</span></div>
+      <div class="i">📍 Where<span>Warehouse 9</span></div>
+      <div class="i">🎟️ Entry<span>Free</span></div>
+    </div>
+    <div class="btn">RSVP Now 👉</div>
+  </div>
+</body>
+</html>

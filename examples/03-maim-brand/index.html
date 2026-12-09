@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<!--
+  Example 3 — MAIM, photography & IT. Brand board: logo system + business card.
+  Direction: SWISS INTERNATIONAL x geometric KUFI modernism. A constructed
+  geometric monogram (an M whose counter is a camera aperture / a network node),
+  on a strict grid, bilingual (MAIM / ميم in Reem Kufi), ink + one amber accent.
+  Board renders to PNG; the print-ready card is card-print.html -> PDF.
+-->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MAIM — brand board</title>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#2b2b2b;}
+  :root{--paper:#ECE7DC;--ink:#15130D;--amber:#C06A1F;--line:rgba(21,19,13,.22);--soft:#6b6356;}
+
+  .canvas{position:relative;width:1480px;height:2140px;overflow:hidden;
+    background:var(--paper);color:var(--ink);
+    font-family:"Space Grotesk",sans-serif;padding:70px 80px 60px;
+    /* default monogram fills — inherited into every <use> instance */
+    --m-bg:var(--amber);--m-fg:var(--ink);--m-ap:var(--paper);--m-ap2:var(--amber);}
+
+  /* Swiss header */
+  .top{display:flex;justify-content:space-between;align-items:flex-start;
+    border-bottom:4px solid var(--ink);padding-bottom:22px;}
+  .top h1{font-family:"Space Mono",monospace;font-weight:700;font-size:22px;
+    letter-spacing:.18em;text-transform:uppercase;}
+  .top .meta{font-family:"Space Mono",monospace;font-size:16px;color:var(--soft);
+    text-align:right;line-height:1.6;letter-spacing:.04em;}
+
+  .cap{font-family:"Space Mono",monospace;font-size:15px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--soft);margin:0 0 20px;}
+  .cap b{color:var(--amber);}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;}
+  .cell{padding:46px 40px;border-bottom:1px solid var(--line);}
+  .cell.r{border-inline-start:1px solid var(--line);}
+
+  /* primary mark cell spans both */
+  .primary{grid-column:1/3;display:flex;align-items:center;gap:56px;
+    padding:60px 40px;border-bottom:1px solid var(--line);}
+  .mark{width:260px;height:260px;flex:none;}
+  .primary .say{max-width:560px;}
+  .primary .say .big{font-weight:700;font-size:40px;line-height:1.1;}
+  .primary .say p{margin-top:16px;font-family:"Newsreader",serif;font-size:21px;
+    line-height:1.5;color:#2c2920;}
+
+  /* lockups */
+  .lock-h{display:flex;align-items:center;gap:28px;}
+  .lock-h .m{width:112px;height:112px;flex:none;}
+  .wm{font-weight:700;font-size:74px;line-height:.9;}
+  .wm small{display:block;font-family:"Space Mono",monospace;font-weight:400;
+    font-size:16px;letter-spacing:.34em;color:var(--soft);margin-top:12px;text-transform:uppercase;}
+  .ar-wm{font-family:"Reem Kufi",sans-serif;font-weight:700;font-size:72px;
+    direction:rtl;line-height:1;}
+  .ar-wm small{display:block;font-family:"Reem Kufi";font-weight:500;font-size:22px;
+    color:var(--soft);margin-top:10px;}
+
+  .lock-stack{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center;}
+  .lock-stack .m{width:120px;height:120px;}
+  .lock-stack .wm{font-size:60px;}
+
+  /* reversed + mono */
+  .rev{background:var(--ink);display:flex;align-items:center;justify-content:center;
+    gap:34px;padding:50px;}
+  .rev .m{width:120px;height:120px;}
+  .rev .wm{color:var(--paper);font-size:62px;}
+  .mono-row{display:flex;align-items:center;gap:40px;justify-content:center;padding-top:14px;}
+  .mono-row .m{width:90px;height:90px;}
+
+  /* favicon test */
+  .fav{display:flex;align-items:flex-end;gap:40px;}
+  .fav .b{text-align:center;}
+  .fav .b .m{display:block;margin:0 auto 10px;}
+  .fav .l{font-family:"Space Mono",monospace;font-size:14px;color:var(--soft);}
+
+  /* colors */
+  .swatches{display:flex;gap:0;}
+  .sw{flex:1;height:120px;position:relative;}
+  .sw span{position:absolute;left:12px;bottom:10px;font-family:"Space Mono",monospace;
+    font-size:14px;letter-spacing:.04em;}
+  .sw.dark span{color:var(--paper);}
+
+  /* business card mockups */
+  .cards{grid-column:1/3;display:flex;gap:46px;padding:56px 40px 20px;align-items:flex-start;}
+  .cardwrap{text-align:center;}
+  .cardwrap .cap{margin-bottom:16px;}
+  /* 85x55mm at ~5.6px/mm -> 476x308 */
+  .card{width:476px;height:308px;background:var(--paper);color:var(--ink);
+    box-shadow:14px 14px 0 rgba(21,19,13,.14);position:relative;overflow:hidden;
+    border:1px solid var(--line);text-align:left;}
+  .card.front{background:var(--ink);color:var(--paper);}
+  .card .pad{position:absolute;inset:30px;}
+  .card.front .m{width:92px;height:92px;}
+  .card.front .fwm{position:absolute;right:30px;bottom:28px;text-align:right;}
+  .card.front .fwm .en{font-weight:700;font-size:40px;letter-spacing:.02em;}
+  .card.front .fwm .ar{font-family:"Reem Kufi";font-weight:700;font-size:30px;
+    direction:rtl;color:var(--amber);}
+  .card.back .nm{font-weight:700;font-size:30px;}
+  .card.back .role{font-family:"Space Mono",monospace;font-size:14px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--amber);margin-top:4px;}
+  .card.back .role .ar{font-family:"Reem Kufi";letter-spacing:normal;text-transform:none;
+    direction:rtl;color:var(--soft);font-size:16px;}
+  .card.back .lines{position:absolute;left:30px;bottom:28px;font-family:"Space Mono",monospace;
+    font-size:14.5px;line-height:1.85;letter-spacing:.02em;}
+  .card.back .bar{position:absolute;top:0;right:0;width:14px;height:100%;background:var(--amber);}
+
+  /* ===== the monogram, defined once, reused via <svg><use>. Fills are driven
+     by custom properties, which DO inherit across the <use> shadow boundary
+     (unlike ancestor-descendant class selectors). Set --m-* on a wrapper to recolor. ===== */
+  .mrk-bg{fill:var(--m-bg);}
+  .mrk-fg{fill:var(--m-fg);}
+  .mrk-ap{fill:var(--m-ap);}
+  .mrk-ap2{fill:var(--m-ap2);}
+  /* variants: reversed, card front (dark), single-ink */
+  .rev,.card.front{--m-bg:var(--paper);--m-fg:var(--ink);--m-ap:var(--amber);--m-ap2:var(--ink);}
+  .single{--m-bg:transparent;--m-fg:var(--ink);--m-ap:var(--paper);--m-ap2:var(--ink);}
+</style>
+</head>
+<body>
+  <!-- symbol definition: a bold geometric M; its central counter holds a lens aperture -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="maim-mark" viewBox="0 0 200 200">
+      <rect class="mrk-bg" x="0" y="0" width="200" height="200"/>
+      <path class="mrk-fg" d="M34 160 V46 H70 L100 104 L130 46 H166 V160 H136 V96 L112 150 H88 L64 96 V160 Z"/>
+      <circle class="mrk-ap" cx="100" cy="78" r="15"/>
+      <circle class="mrk-ap2" cx="100" cy="78" r="6"/>
+    </symbol>
+  </svg>
+
+  <div class="canvas">
+    <div class="top">
+      <h1>MAIM — Brand System</h1>
+      <div class="meta">PHOTOGRAPHY &amp; IT SERVICES<br>IDENTITY SHEET · v1 · 2026</div>
+    </div>
+
+    <!-- 01 primary mark -->
+    <div class="primary">
+      <svg class="mark" viewBox="0 0 200 200">
+        <use href="#maim-mark"/>
+      </svg>
+      <div class="say">
+        <p class="cap">01 / <b>Primary mark</b></p>
+        <div class="big">The M is the lens<br>and the node.</div>
+        <p>One geometric monogram carries both halves of the studio — the aperture
+        in the counter reads as a camera lens and as a network node. Built on a
+        square grid so it scales from a billboard to a favicon.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- 02 horizontal lockup -->
+      <div class="cell">
+        <p class="cap">02 / <b>Horizontal lockup</b></p>
+        <div class="lock-h">
+          <svg class="m" viewBox="0 0 200 200"><use href="#maim-mark"/></svg>
+          <div class="wm">MAIM<small>PHOTOGRAPHY · IT</small></div>
+        </div>
+      </div>
+      <!-- Arabic lockup -->
+      <div class="cell r">
+        <p class="cap">03 / <b>Arabic lockup — ميم</b></p>
+        <div class="lock-h" style="justify-content:flex-end;direction:rtl;">
+          <div class="ar-wm">ميم<small>تصوير · تقنية معلومات</small></div>
+          <svg class="m" viewBox="0 0 200 200"><use href="#maim-mark"/></svg>
+        </div>
+      </div>
+
+      <!-- 04 stacked -->
+      <div class="cell">
+        <p class="cap">04 / <b>Stacked lockup</b></p>
+        <div class="lock-stack">
+          <svg class="m" viewBox="0 0 200 200"><use href="#maim-mark"/></svg>
+          <div class="wm">MAIM<small>PHOTOGRAPHY · IT</small></div>
+        </div>
+      </div>
+      <!-- 05 favicon test -->
+      <div class="cell r">
+        <p class="cap">05 / <b>Favicon test</b> — survives at 16px</p>
+        <div class="fav">
+          <div class="b"><svg class="m" style="width:64px;height:64px" viewBox="0 0 200 200"><use href="#maim-mark"/></svg><span class="l">64</span></div>
+          <div class="b"><svg class="m" style="width:32px;height:32px" viewBox="0 0 200 200"><use href="#maim-mark"/></svg><span class="l">32</span></div>
+          <div class="b"><svg class="m" style="width:16px;height:16px" viewBox="0 0 200 200"><use href="#maim-mark"/></svg><span class="l">16</span></div>
+        </div>
+        <div class="mono-row" style="margin-top:30px;">
+          <svg class="m single" viewBox="0 0 200 200"><use href="#maim-mark"/></svg>
+          <span class="l" style="font-family:'Space Mono';font-size:14px;color:var(--soft)">single-ink · stamps, embossing, one-color print</span>
+        </div>
+      </div>
+
+      <!-- 06 reversed -->
+      <div class="cell" style="padding:0;">
+        <p class="cap" style="padding:30px 40px 0;">06 / <b>Reversed</b></p>
+        <div class="rev" style="margin-top:18px;">
+          <svg class="m" viewBox="0 0 200 200"><use href="#maim-mark"/></svg>
+          <div class="wm">MAIM</div>
+        </div>
+      </div>
+      <!-- 07 colors -->
+      <div class="cell r">
+        <p class="cap">07 / <b>Palette</b></p>
+        <div class="swatches">
+          <div class="sw dark" style="background:var(--ink)"><span>INK · #15130D</span></div>
+          <div class="sw" style="background:var(--amber)"><span>AMBER · #C06A1F</span></div>
+          <div class="sw" style="background:var(--paper);border:1px solid var(--line)"><span>PAPER · #ECE7DC</span></div>
+        </div>
+        <p style="font-family:'Newsreader',serif;font-size:19px;line-height:1.5;margin-top:22px;color:#2c2920">
+          Two typefaces only: <b>Space Grotesk</b> for the wordmark and UI,
+          <b>Reem Kufi</b> for Arabic. Amber is the single accent — never a gradient.</p>
+      </div>
+
+      <!-- 08 business card -->
+      <div class="cards">
+        <div class="cardwrap">
+          <p class="cap">08 / <b>Business card — front</b> · 85×55mm</p>
+          <div class="card front">
+            <div class="pad"><svg class="m" viewBox="0 0 200 200"><use href="#maim-mark"/></svg></div>
+            <div class="fwm"><div class="en">MAIM</div><div class="ar">ميم</div></div>
+          </div>
+        </div>
+        <div class="cardwrap">
+          <p class="cap">09 / <b>Business card — back</b></p>
+          <div class="card back">
+            <div class="bar"></div>
+            <div class="pad">
+              <div class="nm">Maher Albeek</div>
+              <div class="role">Photographer &amp; IT Engineer<br><span class="ar">مصوّر ومهندس تقنية معلومات</span></div>
+            </div>
+            <div class="lines">
+              maim.studio&nbsp;&nbsp;·&nbsp;&nbsp;@maim.studio<br>
+              +963 11 555 0190&nbsp;&nbsp;·&nbsp;&nbsp;Damascus, SY
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
